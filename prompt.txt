@@ -1,0 +1,12 @@
+Build ONE make.fun entry (entry 1) for "One Line to Your Boss You'd Never Send"
+(slug u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70) and stop
+before bundling/submitting. Free bounty, GitHub-backed: public repo required.
+Judge compares lines pairwise on humour, specificity, relatability; gate is
+/output/entry.txt, UTF-8, 1-200 chars, one line naming an exact moment.
+Generate candidates with gen-lines.py (TokenRouter DeepSeek free), add a few
+of your own, then have a fresh reviewer blind-judge them and build only from
+the winner. Anchor the repo with kit init before any file write. Write
+main.py, README.md (live badges + bounty link), prompt.txt and LICENSE
+yourself; run twice byte-identical, edit, run again, commit. Create the
+public GitHub repo, push history, verify About homepage and makefun topic.
+Do not bundle, do not submit, do not create any cron.
